@@ -53,7 +53,7 @@ fi
 # --- 1. Call API ---
 # -s means silent mode (no progress bar)
 echo "Fetching data from API: $API_URL"
-RAW_RESPONSE=$(curl -L -H "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" -s "$API_URL")
+RAW_RESPONSE=$(curl -L -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" -s "$API_URL")
 CURL_EXIT_CODE=$?
 
 # Exception Check 1: Check if curl command executed successfully
